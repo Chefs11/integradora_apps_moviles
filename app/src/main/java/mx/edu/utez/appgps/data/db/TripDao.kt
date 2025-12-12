@@ -38,3 +38,6 @@ interface TripDao {
     @Delete
     suspend fun deleteTrip(trip: Trip)
 }
+
+
+

@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "mx.edu.utez.appgps"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "mx.edu.utez.appgps"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -67,8 +67,9 @@ dependencies {
     // Ubicación
     implementation("com.google.android.gms:play-services-location:21.2.0")
 
-    // Mapas
-    implementation("org.osmdroid:osmdroid-android:6.1.17")
+    // Mapas (Versión corregida para compatibilidad)
+    implementation("com.google.maps.android:maps-compose:4.3.3")
+    implementation("com.google.android.gms:play-services-maps:18.2.0")
 
     // Cámara
     implementation("androidx.camera:camera-core:1.3.3")

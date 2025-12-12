@@ -19,6 +19,11 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppGPS">
 
+        <!-- Clave de API de Google Maps (Lugar correcto) -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCeiB8iFM5lhOAcqg6pBpf6EaT288eUf5s" />
+
         <!-- CORRECCIÓN: Provider corregido -->
         <provider
             android:name="androidx.core.content.FileProvider"
